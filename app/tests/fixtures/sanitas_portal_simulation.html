@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Portal Sanitas Simulado</title>
+  </head>
+  <body>
+    <section id="login">
+      <input data-testid="sanitas-login-username" />
+      <input data-testid="sanitas-login-password" type="password" />
+      <button data-testid="sanitas-login-submit" type="button">Ingresar</button>
+      <div data-testid="sanitas-login-error" hidden>Credenciales inválidas</div>
+    </section>
+    <section id="radicacion" hidden>
+      <input data-testid="sanitas-upload-input" type="file" multiple />
+      <span data-testid="sanitas-uploaded-count">0</span>
+      <button data-testid="sanitas-submit-radicacion" type="button">Radicar</button>
+      <span data-testid="sanitas-numero-radicado"></span>
+      <span data-testid="sanitas-radicacion-status"></span>
+    </section>
+    <script>
+      const loginSection = document.getElementById("login");
+      const radicacionSection = document.getElementById("radicacion");
+      const loginError = document.querySelector('[data-testid="sanitas-login-error"]');
+      const uploadInput = document.querySelector('[data-testid="sanitas-upload-input"]');
+      const uploadedCount = document.querySelector('[data-testid="sanitas-uploaded-count"]');
+      const numeroRadicado = document.querySelector('[data-testid="sanitas-numero-radicado"]');
+      const radicacionStatus = document.querySelector('[data-testid="sanitas-radicacion-status"]');
+
+      document.querySelector('[data-testid="sanitas-login-submit"]').addEventListener("click", () => {
+        const username = document.querySelector('[data-testid="sanitas-login-username"]').value;
+        const password = document.querySelector('[data-testid="sanitas-login-password"]').value;
+        if (username === "valid-user" && password === "valid-pass") {
+          loginSection.hidden = true;
+          radicacionSection.hidden = false;
+          loginError.hidden = true;
+          return;
+        }
+        loginError.hidden = false;
+      });
+
+      uploadInput.addEventListener("change", () => {
+        uploadedCount.textContent = String(uploadInput.files.length);
+      });
+
+      document.querySelector('[data-testid="sanitas-submit-radicacion"]').addEventListener("click", () => {
+        if (!uploadInput.files.length) {
+          radicacionStatus.textContent = "missing_attachments";
+          return;
+        }
+        numeroRadicado.textContent = "RAD-SANITAS-789";
+        radicacionStatus.textContent = "radicada";
+      });
+    </script>
+  </body>
+</html>

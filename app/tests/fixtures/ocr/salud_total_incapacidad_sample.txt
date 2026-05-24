@@ -1,0 +1,9 @@
+CLINICA SAN IGNACIO
+Médico: 1143457721 JAVIER DAVID GUZMAN BERNAL
+Información Paciente: MELANYS PAOLA JIMENEZ SANCHEZ Tipo Paciente: Contributivo Sexo: Femenino
+Tipo Documento: Cédula_Ciudadanía Número: 1002022473
+Entidad: EPS002 SALUD TOTAL EPS
+Días de Incapacidad: 2 Fecha Inicial: 21/abril/2026 Fecha Final: 22/abril/2026
+Codigo Diagnostico Principal: G432 - ESTADO MIGRAÑOSO
+Origen: Comun
+T. Profesional 1143457721
