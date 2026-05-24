@@ -1,0 +1,47 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local env
+.env
+.env.local
+
+# Runtime / demo files
+tmp/
+*.log
+
+# Playwright
+test-results/
+playwright-report/
+
+# OS
+.DS_Store.DS_Store
+.DS_Store
+
+# Python / env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local env
+.env
+.env.local
+
+# Runtime / demo
+tmp/
+*.log
+
+# macOS
+.DS_Store
+
+# Playwright
+test-results/
+playwright-report/
